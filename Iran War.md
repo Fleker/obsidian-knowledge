@@ -27,6 +27,13 @@ title: "Iran War"
 * [Asha Rangappa highlights a court filing suggesting the DoD utilized xAI's Grok Gov Model for targeting operations during military conflict.](https://bsky.app/profile/theophite.bsky.social/post/3mor2xcgwgc2x)
 
 - I [ask](https://x.com/HandNF/status/2036084069184754032) if it is appropriate for Iran to launch missiles in the name of people like Aaron Bushnell and Rachel Corrie.
+* [Iranian drone strikes resulting from a geopolitical event in 2026 led to the irreversible loss of customer data within Amazon Web Services' Bahrain region.](https://x.com/tpschmidt_/status/2107003358376780108)
+
+* [A widow claims death benefits aren't being provided to a soldier killed during 'Operation Epic Fury' because the war wasn't declared, leading to criticism of MAGA's leadership.](https://x.com/weaselwatchr/status/2094865244703052212)
+
+* Russia is providing satellite images of Saudi infrastructure [for Houthis to strike](https://bsky.app/profile/sjshancoxli.liberalcurrents.com/post/3myxsm63bok22)
+
+
 
 
 

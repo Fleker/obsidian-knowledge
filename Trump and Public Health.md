@@ -15,7 +15,7 @@ title: "Trump and Public Health"
 * [According to Nature, a key US infectious-disease research institute has instructed staff to remove 'biodefense' and 'pandemic preparedness' from its website.](https://www.instapaper.com/read/1979171641)
 * [In a newsletter for The Verge, Victoria Song discusses how Oura is lobbying Washington for a 'digital health screener' classification to navigate the blurry FDA regulations between wellness and medical devices.](https://www.instapaper.com/read/1978741135)
 * [According to Rolling Stone, newly revealed documents show CDC political appointees bypassed standard scientific review to fast-track a controversial, RFK Jr.-backed vaccine study in Guinea-Bissau that would withhold hepatitis B vaccines from infants.](https://www.instapaper.com/read/1982589527)
-
+- [Joey Politano highlights a post by Dr. Lucky Tran showing a post-pandemic plunge in US child vaccination rates, leaving over 70% of counties lacking herd immunity against measles.](https://bsky.app/profile/josephpolitano.bsky.social/post/3mtclrqkukk2c)
 
 
 > Written with [StackEdit](https://stackedit.io/).

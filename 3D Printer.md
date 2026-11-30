@@ -25,6 +25,7 @@ You can use OSS tools like [OpenScan](https://openscan.eu/). They [can produce r
 * [On blog.adafruit.com, Phillip Torrone warns that New York's proposed budget bill requiring "blocking technology" on 3D printers to detect firearm blueprints threatens the maker and open-source communities.](https://www.instapaper.com/read/1978688040)
 * [Kitten (@kitten_beloved) highlights the duality of 3D printing as a revolutionary tool for makers—capable of creating functional items like firearms—versus a source of useless plastic waste for average consumers.](https://x.com/kitten_beloved/status/2046310563312197803)
 * [Lukas Ziegler showcases Functgraph, an innovative 3D printer and assembly station developed at Meiji University that autonomously prints, cleans, and assembles its own tools to perform physical tasks like a mini-factory.](https://x.com/lukas_m_ziegler/status/2049024010214601118)
+* [Joe Flaherty highlights how a cottage industry of vibe-coded G-code generators is driving a wave of innovation in 2D plotters for artists.](https://x.com/josephflaherty/status/2083930026441908729)
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTEwMzI4MjQwNywxNDc4NjIwOTE2LC0xOT

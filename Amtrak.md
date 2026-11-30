@@ -44,6 +44,9 @@ This will go [from Raleigh to Richmond](https://x.com/Amtrak/status/181038839729
 * [Amtrak achieved record-breaking ridership for the second consecutive year, reaching an all-time high of 261.2K views.](https://x.com/ThunderWolf08/status/1990108332837745105)
 * Mardi Gras line that restarted [at double projected ridership](https://x.com/ThunderWolf08/status/1997532553885192608)
 * [This 1970s Amtrak advertisement promotes train travel as a solution to the rising cost of gasoline during the energy crisis, highlighting its affordability and convenience compared to driving.](https://x.com/berkie1/status/2030802870258294851)
+* [Ryan Deto shared that Amtrak confirmed a second daily Pennsylvanian train service connecting Pittsburgh to Harrisburg, Philadelphia, and New York City starting later this year.](https://x.com/RyanDeto/status/2084630499650077070)
+
+
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbMzQxNjYwNzY5LC0yMDMwNDY0NV19

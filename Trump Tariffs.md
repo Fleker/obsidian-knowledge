@@ -33,3 +33,10 @@ title: "Trump Tariffs"
 * [Phil Magness clarifies that a "balance of payments deficit" in 1971 referred to a draw on foreign currency reserves under the Bretton Woods system, distinct from trade or current account deficits, and argues that Trump's tariffs are illegally redefining the term.](https://x.com/PhilWMagness/status/2025664144205041695)
 * [Illinois soybean farmers welcome federal USDA aid to offset trade dispute losses but fear long-term damage to critical international export markets like China.](https://www.instapaper.com/read/1984546812)
 * [New Liberals sarcastically highlights the basic economic reality that tariffs increase costs after the White House reduces agricultural tariffs to help farmers.](https://x.com/CNLiberalism/status/2061778550831624515)
+* ["The Other Liberation Day: The Liberation of the Rest of the World from Trade with the United States" - Cato Institute (undefined)](https://www.cato.org/briefing-paper/other-liberation-day-liberation-rest-world-trade-united-states)
+* [Derek Guy (@dieworkwear) explains how the US-Canada trade war harms domestic premium businesses by raising input costs for Japanese denim and reducing international sales.](https://x.com/dieworkwear/status/2091036337038393709)
+
+* [John Michael McGrath criticizes the UAW's trade statement as incoherent for rejecting escalation against Canada while simultaneously supporting Section 232 tariffs on auto and heavy trucks.](https://bsky.app/profile/jm-mcgrath.bsky.social/post/3mtwbbiwtr22g)
+
+
+

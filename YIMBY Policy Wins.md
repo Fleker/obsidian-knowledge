@@ -6,6 +6,10 @@ title: "YIMBY Policy Wins"
 Examples of [YIMBYism](./YIMBYism.html) advocacy in the wild.
 
 * [A Twitter exchange highlights contrasting viewpoints on YIMBY (Yes In My Backyard) movements, with one user claiming they authored strong displacement protections while another alleges they facilitate gentrification and displacement of affordable housing.](https://x.com/ArmandDoma/status/1992403587943837975)
+
+## International
+* [Stephen Jacob Smith shared that the 2027 IBC allows single-stair apartment buildings up to four stories, referencing new codes in section 1000.3.3.2.](https://bsky.app/profile/stephenjacobsmith.com/post/3mxyx5bqmdk2t)
+
 ## National
 - National Association of Realtors has [reached a settlement](https://x.com/GaryWinslett/status/1769366070089900397) to cut down on the rent-seeking
 - In 2024, there have been [65 bills passed in 20 states](https://x.com/mnolangray/status/1830310215159529670) around the country
@@ -69,6 +73,13 @@ Emeryville is [one city that has managed to retain Black residents through devel
 * Berkeley has ended single-family-only zoning in the city [in mid 2025](https://x.com/cafedujord/status/1938491654455107900) 
 * [M. Nolan Gray clarifies that California YIMBY's current sponsored bills focus on non-zoning housing reforms, such as streamlining subdivisions, lowering ADU fees, and reforming condo litigation.](https://x.com/mnolangray/status/2062066147542089844)
 * [Alex Armlovich explains how California's AB2923 and YIMBY laws empowered BART to control its own zoning, enabling a massive transit-oriented development at West Oakland Station that was previously illegal.](https://x.com/aarmlovi/status/2071625872100950032)
+* [California Democrats passed SB 958, eliminating coastal building height environmental reviews, potentially leading to massive condo development, while Republicans opposed anti-development regulations.](https://x.com/mnolangray/status/2095307944954851546)
+
+* [Jeff Baker shares evidence showing that rental prices are declining in a Berkeley building, contrasting this with the commonly held belief that rents never decrease, prompting discussion about housing affordability.](https://bsky.app/profile/jwbee.bsky.social/post/3muuuymy7rc2q)
+
+* [California experienced a 33% increase in multifamily housing permits this year, marking a strong start to the year, fueled by recent CEQA reforms. Buffy Wicks ( @buffywicks.bsky.social ) shared this encouraging sign of progress.](https://bsky.app/profile/buffywicks.bsky.social/post/3my6a3q3uak2h)
+
+
 
 
 ### California State Laws
@@ -108,6 +119,9 @@ Emeryville is [one city that has managed to retain Black residents through devel
 * [TODNewsHub highlights San Francisco's final approval of a 23-story apartment tower at 1965 Market Street, signaling a shift away from NIMBY delays toward transit-oriented housing development.](https://x.com/TODNewsHub/status/2074126068110205025)
 * [Benjamin Schneider (@urbenschneider) highlights a new 8-story, 8-unit building near USF as one of the first projects demonstrating the impact of San Francisco's recent upzoning.](https://x.com/urbenschneider/status/2074497005850706228)
 * [Bilal Mahmood celebrates the news that San Francisco's infamous empty Divisadero car wash, a symbol of the city's stalled housing pipeline, is finally set to become 203 apartments.](https://x.com/ArmandDoma/status/2087962235184288252)
+* [Senator Weiner's bills are credited with enabling the significant increase in approved housing in San Francisco, particularly affordable units, though city policy needs to facilitate their full potential. Key vocabulary: Senator Wiener, SB 35, affordable housing, state law, city policy.](https://x.com/bilalmahmood/status/2104594740109087170)
+
+
 
 ### San Diego
 - 22-story [high rise](https://x.com/AaronGuhreen/status/1844115942625923548) in Pacific Beach
@@ -165,6 +179,9 @@ Denver has managed to [curb the tide on homelessness](https://newdemocracy.net/t
 * [M. Nolan Gray (@mnolangray) praises Governor JB Pritzker's plans to liberalize zoning, streamline permitting, and modernize building codes in Illinois.](https://x.com/mnolangray/status/2035531607378207168)
 * [Hayden (@the_transit_guy) celebrated Illinois Governor JB Pritzker's announcement to prioritize people over parking lots through the Building Up Illinois Developments Plan.](https://x.com/the_transit_guy/status/2036961050042482724)
 * [According to a Chicago Sun-Times commentary, Gov. JB Pritzker's BUILD agenda prioritizes ho
+* [The $3B Foundry Park project in Chicago has begun with permits submitted for multiple buildings, including a 41-floor residential building and an 8-floor residential building alongside a plaza and underground parking.](https://x.com/minc798/status/2113395365680402605)
+
+
 
 
 ## Maine
@@ -326,6 +343,11 @@ The city is looking for funding [inclusionary zoning buildings](https://www.nyti
 * [Basil (@LinkofSunshine) highlights that the NYC planning committee has achieved three consecutive months of unanimous approval on rezoning decisions without a single dissenting vote.](https://x.com/LinkofSunshine/status/2092010935770583346)
 * [@the_transit_guy highlights the adaptive reuse of an abandoned industrial building in Long Island City, which has been converted into a 182-unit condominium complex and a new waterfront park.](https://x.com/the_transit_guy/status/2085368475984220339)
 * [Basil (@LinkofSunshine) highlights how the 2001 Long Island City rezoning, which removed height limits and raised the FAR, vastly outperformed expectations by producing nearly 11,000 housing units instead of the projected 300.](https://x.com/LinkofSunshine/status/2093152123001114721)
+* [The thread discusses YIMBY's cultural victory represented by Mamdani's nomination to chair the Board of Standards and Appeals, alongside a comment from John Mangin on housing and the impact of luxury development on gentrification.](https://x.com/dmtrubman/status/2086485843720515828)
+
+* [A 35-story residential building with 3,757 views is proposed for zoning in the Midtown South rezoning area of Chelsea, Manhattan, according to a New York YIMBY article. The project, filed with permits, aims to develop a significant tower on a relatively small lot.](https://x.com/SoBendito/status/2112885059317612724)
+
+
 
 
 ## North Carolina
@@ -336,6 +358,10 @@ The city is looking for funding [inclusionary zoning buildings](https://www.nyti
 
 
 ## Ohio
+
+* [The City of Cincinnati website offers comprehensive services, multi-language translation support, and community resources like 311cincy and the Vision Zero safety initiative for residents and visitors.](https://www.cincinnati-oh.gov/oes/mobility1/connected-communities/)
+* [Managed by The Port, Cincinnati is leading the nation in adaptive reuse by converting vacant downtown office spaces into thousands of new residential housing units.](https://www.cincinnatiport.org/offices-to-apartments/)
+* [The City of Cincinnati website provides comprehensive translation options in numerous languages to ensure residents, businesses, and visitors can easily access municipal services and 311Cincy support.](https://www.cincinnati-oh.gov/planning/adus/)
 
 ### Columbus
 The city passed [a number of housing reforms](https://x.com/aarmlovi/status/1818106105462931486) including relief on <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Parking Mandates</span> and broad upzoning.
@@ -351,6 +377,11 @@ The city passed [a number of housing reforms](https://x.com/aarmlovi/status/1818
 * [Bend, Oregon's planned construction of 1,000 new apartments in 2025 is expected to significantly reduce rental costs.](https://x.com/mnolangray/status/1988437417515471192)
 * [Portland's Residential Infill Project, allowing middle housing on single-family lots since 2020, has successfully built 1,400 homes, offering a $300K price advantage.](https://x.com/berkie1/status/2008629758624399560)
 * [Oregon has implemented statewide zoning reforms to standardize housing regulations, overriding local restrictions and legalizing lot splits to address housing affordability challenges, following successful models in other developed nations.](https://www.instapaper.com/read/1868247252)
+* [The Oregon State Legislature's SB 1521 prohibits local governments in the Portland MSA from enforcing affordable housing mandates on developers unless they calculate and offset the developers' expected financial losses.](https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1521)
+
+
+### Portland
+* [The City of Portland has issued a new Building Code Guide allowing single-stair apartment buildings up to four stories under specific conditions to support multifamily housing on smaller lots.](https://www.portland.gov/ppd/commercial-permitting/news/2025/11/4/city-building-fire-officials-establish-guidelines-new)
 
 
 ## Pennsylvania
@@ -368,6 +399,12 @@ The city passed [a number of housing reforms](https://x.com/aarmlovi/status/1818
 - $750 [in a triplex](https://x.com/dmtrubman/status/1841479987309773019)
 - A recent surge in apartments, 13K in 2024, is [leading to a rent decrease](https://x.com/jongeeting/status/1879880291566883177/photo/1)
 - [Nearly a quarter of the homes in Philly in 2024 were in one zip code](https://t.co/RU1PViwosH)
+
+
+### Pittsburgh
+* [Pro-Housing Pittsburgh celebrates the recent passage of significant zoning reforms in Pittsburgh, including the removal of parking and floor-area ratio requirements, legalization of ADUs, and creation of tax incentives for affordable housing, marking a positive step towards housing affordability.](https://x.com/ProHousingPgh/status/2116140898325062132)
+
+
 
 ## South Carolina
 
@@ -414,7 +451,7 @@ Rents [are now falling](https://x.com/ArmandDoma/status/1810161795480580249).
 * [Washington state compensates developers for building affordable housing, unlike California where a lack of compensation may hinder project feasibility.](https://x.com/tobyhardtospell/status/1941998597513596981)
 * [Saad Asad highlights that Washington unanimously legalized scissor stairs, a building code reform that frees up to 56% more living space per floor to enable cheaper housing.](https://x.com/realsaadasad/status/2057862056213127348)
 - Spokane passed [several housing reforms](https://x.com/JosephPolitano/status/1874197600796393506) which have led to a record housing boom
-
+* [The Washington State Department of Commerce reviews local comprehensive plans and housing development regulations under the Housing Accountability Act to ensure compliance with state law.](https://www.commerce.wa.gov/growth-management/housing-planning/housing-accountability-act/)
 
 ### Seattle
 - Parkview Green project will [redevelop lots and let owners live in the penthouse](https://x.com/drvolts/status/1801733780287406109)

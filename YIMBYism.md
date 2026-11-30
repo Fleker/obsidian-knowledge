@@ -9,6 +9,10 @@ Some YIMBYs support a [Land Value Tax](./Land%20Value%20Tax.html).
 
 * [TheOmniZaddy and Rowan Fornow discuss how the 'Abundance' movement has successfully influenced elite persuasion through Substack newsletters rather than traditional protests.](https://x.com/TheOmniZaddy/status/2021418566407553518)
 * [The NY Times Editorial Board highlights how a severe mismatch between housing supply and demand has caused home prices to soar, arguing that building more homes is essential to restoring affordability and economic mobility.](https://www.instapaper.com/read/2013037938)
+* [Daniel Trubman (@dmtrubman) argues that YIMBYs are fighting for beautiful buildings by tackling structural barriers such as single-stair codes, mass timber legalization, and parking minimums.](https://x.com/dmtrubman/status/2077114159615943151)
+
+
+
 
 ## Why it matters
 [50% of NYers are 'rent burdened](https://twitter.com/JosephPolitano/status/1750627814322168245).
@@ -123,7 +127,7 @@ These housing projects are not the most aesthetic. However, they are relatively 
 ## YIGBY
 Yes in God's Backyard, allowing affordable housing to be built on church land. This helps supply the church with funding to keep going while helping residents.
 
-"Yes in God's Backyard", allowing church campuses to build affordable housing. That rent can benefit church maintenance. This is something as part of Mayor Adams' <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">City of Yes</span>.
+"Yes in God's Backyard", allowing church campuses to build affordable housing. That rent can benefit church maintenance. This is something as part of Mayor Adams' [City of Yes](./City%20of%20Yes.html).
 
 ## YIMBY Memes
 - [Density allows everyday people to outbid the rich for land.](https://twitter.com/Tesho13/status/1765365582902260169)
@@ -147,11 +151,12 @@ ODg1NjIwNjldfQ==
 -->
 
 <div class="backlinks-section">
-  <h4 class="backlinks-title">🔗 Linked References (5)</h4>
+  <h4 class="backlinks-title">🔗 Linked References (6)</h4>
   <ul class="backlinks-list">
     <li class="backlink-item-wrap"><a href="./Zellnor%20Myrie.html" class="backlink-item">📄 Zellnor Myrie</a></li>
     <li class="backlink-item-wrap"><a href="./YIMBY%20Policy%20Wins.html" class="backlink-item">📄 YIMBY Policy Wins</a></li>
     <li class="backlink-item-wrap"><a href="./Vacancy%20Chains.html" class="backlink-item">📄 Vacancy Chains</a></li>
+    <li class="backlink-item-wrap"><a href="./City%20of%20Yes.html" class="backlink-item">📄 City of Yes</a></li>
     <li class="backlink-item-wrap"><a href="./Basement%20Apartments.html" class="backlink-item">📄 Basement Apartments</a></li>
     <li class="backlink-item-wrap"><a href="./Arrow%20Linen%20Rezoning.html" class="backlink-item">📄 Arrow Linen Rezoning</a></li>
   </ul>

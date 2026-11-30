@@ -9,6 +9,14 @@ title: "Wealth Taxes"
 * [The proposed billionaire tax would tax borrowed amounts as capital gains, offsetting the tax with deductions from stock sales, aiming to address the "buy-borrow-die" problem.](https://x.com/ArmandDoma/status/2006127516629532926)
 * ["The fact that the rich move rather than fight the tax shows how little political power they actually have. It also shows how powerful unions and other special interest groups are."](https://x.com/gregorykennedy/status/2032093383372714085)
 * [Matthew Yglesias notes that the public perception of billionaires being constantly famous is an illusion, as many of the world's wealthiest individuals, like Larry Page and various Walton heirs, maintain a very low profile.](https://x.com/MalarkeyControl/status/2065892086130372901)
+* [Anna Stansbury highlights that effective tax rates on billionaires in Sweden and Norway are counterintuitively low at just 15% to 20%, creating a stark gap with the highly taxed middle class.](https://x.com/annastansbury/status/2090335185011413100)
+
+* [Gabriel Zucman shared new research revealing that the super-rich in Sweden and Norway pay surprisingly low effective tax rates of 15–20% compared to 50% for the upper middle class, largely due to income shielding via personal holding companies.](https://x.com/gabriel_zucman/status/2090332024003334299)
+* [A study of Norway's recent wealth tax reforms (2021-2024) suggests that despite a significant increase in tax revenue, firms did not significantly reduce investment, and outmigration primarily affected the wealthiest individuals.](https://x.com/jdcmedlock/status/2108642665084690443)
+
+
+
+
 
 
 ## In New York

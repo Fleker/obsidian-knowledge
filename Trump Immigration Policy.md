@@ -110,7 +110,23 @@ title: "Trump Immigration Policy"
 * [Aaron Rupar highlights that ICE officials, under questioning by Rand Paul, confirmed that yelling at officers is not assault and recording them is not a crime.](https://bsky.app/profile/atrupar.com/post/3meogyr355n2q)
 * * [Following a ProPublica report highlighting detained children, staff at an ICE facility in Dilley, Texas, reportedly raided dormitories to confiscate and destroy letters written by the children.](https://bsky.app/profile/volts.wtf/post/3mf3ft6ika227)
 * ["EXCLUSIVE — In a bizarre turn of events, ICE officers say morale is lower under Trump than it was under Biden."](https://x.com/Anna_Giaritelli/status/2079964918552416417)
+* [Oliver Willis commends Democrats for holding shadow hearings to publicize harsh ICE detention conditions, such as a Chicago teen's experience with solitary confinement.](https://bsky.app/profile/owillis.bsky.social/post/3mrul2jizuc2h)
 
+* [A Texas town financially incentivized by ICE has experienced a significant population decrease and economic hardship due to increased deportations, leading to concern among local residents and law enforcement.](https://x.com/jasonc_nc/status/2114468351057821804)
+
+* [A scathing Department of Homeland Security Inspector General report details violations of ICE standards at the now-closed Everglades detention camp, nicknamed "Alligator Alcatraz," including detainees being punished by confinement in a exposed metal cage in the heat. DHS highlighted monitored time in small enclosures with locking mechanisms.](https://bsky.app/profile/reichlinmelnick.bsky.social/post/3mvihrmqg522l)
+
+* [ICE implements a tactic of briefly releasing detainees after a successful habeas petition only to immediately re-arrest them, claiming the petition was fulfilled, forcing habeas attorneys to repeatedly fight for release.](https://bsky.app/profile/danielsuitor.com/post/3mwwedmj6c22c)
+
+* [A draft DHS report reveals that ICE significantly shortened and streamlined the training for a large number of new officers involved in immigration enforcement, potentially compromising their preparedness and violating established standards.](https://bsky.app/profile/reichlinmelnick.bsky.social/post/3n2wumia2gc2y)
+
+
+
+
+## H1B
+* [Connor O'Brien warns that taxing international graduates through high OPT fees would weaken the merit-based immigration system, as F-1 student visa holders transitioning to H-1B status command higher wages than other recipients.](https://x.com/cojobrien/status/2083169437163687956)
+
+* [Zach Weinersmith (@ZachWeiner) highlights an NBER working paper showing that H-1B immigration actually raises incomes for native-born workers, challenging critics who argue it harms American wallets.](https://x.com/ZachWeiner/status/2086895173460492347)
 
 
 <!--stackedit_data:

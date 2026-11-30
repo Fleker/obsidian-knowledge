@@ -61,6 +61,12 @@ The community who gets an input are wealthy, white, and old.
 
 * [Building codes disproportionately increase multifamily housing costs, leading to higher prices compared to single-family homes, a situation exacerbated by a lack of cost-benefit analysis.](https://x.com/coryfromphilly/status/2040829360618561829)
 
+## Nationally
+* [Simon Kuestenmacher shared a map highlighting US cities that once had populations exceeding 100,000 residents but have since experienced significant demographic decline.](https://x.com/simongerman600/status/2080541023005028584)
+
+
+
+
 ## Degrowth
 
 * [Alex Armlovich (@aarmlovi) argues that downzoning causes urban sprawl and that growth controls can ultimately cap metro size, challenging the notion that zoning constraints do not affect metropolitan population and housing costs.](https://x.com/aarmlovi/status/2051644286664319051)
@@ -70,6 +76,13 @@ The community who gets an input are wealthy, white, and old.
 ### Schools
 
 * [Max Dubler highlights the irony of NIMBYs using "school capacity" to oppose multifamily housing when school enrollment is actually declining in California and Massachusetts.](https://x.com/maxdubler/status/2032462272422089205)
+
+### Economics
+
+* [Municipal fiscal policy expert Matthew Zeitlin argues that childless young professionals are significant tax payers and economic drivers for cities despite perceptions of them not consuming expensive services.](https://x.com/MattZeitlin/status/2115795457083613678)
+
+
+
 
 ## Research
 
@@ -107,6 +120,12 @@ The community who gets an input are wealthy, white, and old.
 * [Assembly Rick Zbur opposes SB79, advocating for radical climate action but prioritizing responsible development that respects existing residential neighborhoods and avoids building high-density housing directly adjacent to transit.](https://x.com/zennonuc/status/1958938470740570581)
 * [California's Proposition 19 has transformed property ownership into a hereditary system, resembling feudalism where inheriting a house is often the only way to acquire one, according to Alex Armlovich and Arpit Gupta.](https://x.com/aarmlovi/status/2028229689412575332)
 * [Adam Singer on hottakes.space highlights how wealthy NIMBYs in Yountville, California, use bad-faith objections and delay tactics to block affordable housing developments like Yountville Commons.](https://www.instapaper.com/read/1997306744)
+* [Armand Domalewski highlights how California's intense regulatory environment, from CEQA hurdles to manufacturing bans, severely restricts the state's ability to build both housing and advanced technology.](https://x.com/ArmandDoma/status/2091293634201276586)
+
+* [Marin County NIMBY's are opposing affordable housing projects while publicly claiming a commitment to social integration, sparking cynicism regarding their motivations.](https://bsky.app/profile/resnikoff.bsky.social/post/3mwlgyxv35c2c)
+
+
+
 
 ### Livable California
 A Californian NIMBY [advocacy group](https://twitter.com/cafedujord/status/1781732141229101282?t=VyUFLKq_p4HZU91Jz2fx2A&s=19)
@@ -139,6 +158,20 @@ The Providence Foundation is a homeless nonprofit [that has stolen $150k](https:
 * [Chef Thomas Keller, owner of The French Laundry, opposes an affordable housing project near his Yountville restaurant, citing concerns about parking and unit size, sparking criticism of NIMBYism. ](https://x.com/sam_d_1995/status/2028247649191645513)
 * [Kane (@kane) criticizes San Francisco's progressive NIMBYs as economically illiterate, highlighting that building 40,000 subsidized homes would cost $17.9 billion, exceeding the city's entire two-year budget.](https://x.com/kane/status/2064798516241973751)
 * [ConnectedSF shared updates on a local protest opposing the proposed 25-story Marina Safeway Development, urging residents to sign a petition against the fast-tracked AB 2011 approval.](https://x.com/ConnectedSF/status/2039404758335939050)
+* [Max Dubler critiques the 'Lead Paint Theory of Anti Gentrification,' arguing that preserving neighborhood disamenities like freeways or blocking libraries to prevent displacement does not work.](https://bsky.app/profile/maxdubler.com/post/3mobsocr7jk2c)
+
+* [Armand Domalewski questions the necessity of strict ceiling-height minimums, highlighting how San Francisco's 7'6" requirement has prevented a homeowner from legalizing basement units for over 20 years.](https://x.com/ArmandDoma/status/2077894686740750435)
+
+* [A San Francisco couple faces demolition of their Buddhist meditation room due to a roof overhang exceeding the city's 1-foot regulation, highlighting a conflict between residential preservation and urban planning.](https://x.com/coryfromphilly/status/2100986798369648926)
+
+* [A San Francisco nonprofit, MEDA, initiated a teacher housing project on an abandoned lot, but it has been put on hold due to loan issues and subsequent abandonment.](https://x.com/kane/status/2098260679111360841)
+
+* [A developer developing housing on a Safeway in San Francisco alleges that neighborhood opponents are misusing civil rights law to block new construction in the Marina district. Key vocabulary: developer, housing, civil rights, Marina, opponents.](https://x.com/sfchronicle/status/2115941828184711259)
+
+* [Jordan Grimes highlights how land-use policy decisions over the past 50+ years by influential entities are a root cause of the Californian housing crisis, illustrating broader concerns about governance.](https://bsky.app/profile/cafedujord.bsky.social/post/3muy5t5trhk2t)
+
+
+
 
 ### California Coastal Commission
 
@@ -162,6 +195,24 @@ An organization seemingly committed to preserving property values through malice
 * [A proposed affordable housing project in Little Tokyo is facing opposition from NIMBYs who are protesting perceived modernization, despite the project's aim to address affordability.](https://x.com/yinyang_yo_/status/2054957914780221612)
 * [In his Substack article, Stan Oklobdzija argues that rising Sunbelt cities are merely repeating Los Angeles's unsustainable, car-centric model of urban sprawl that has already reached its physical limits.](https://www.instapaper.com/read/1994603513)
 * [Sam (@samd.bsky.social) criticizes left-NIMBYs in Los Angeles for comparing the development of mixed-income housing on a warehouse site to Japanese internment.](https://bsky.app/profile/samd.bsky.social/post/3mgsy2e33ys2g)
+* [Armand Domalewski points out the absurdity of opposing neighborhood improvements like street cleaning due to gentrification fears, which ironically leads to advocating for dirtier streets to keep rent low.](https://x.com/ArmandDoma/status/2067283484100690176)
+
+* [Max Dubler and Ned Resnikoff highlight the critical need to acknowledge policy tradeoffs in city planning, pointing out a contradiction in a South LA community plan that simultaneously advocates for protecting industrial zoning and bemoans industrial pollution.](https://bsky.app/profile/resnikoff.bsky.social/post/3mtelo5btyc2b)
+
+* [Jordan Grimes (@cafedujord) mocks the City of LA's decision to deny a legally compliant housing project in Woodland Hills based on the absurd claim that the area is a mountain lion habitat.](https://x.com/cafedujord/status/2090540169216877037)
+
+	* [Basil (@LinkofSunshine) highlights how the L.A. City Council used the excuse of mountain lions to block a 400-residence housing development on a Woodland Hills golf course, despite no historical spottings of the animals on the lot.](https://x.com/LinkofSunshine/status/2092293454948597832)
+
+* [Eagle Rock residents are voicing concerns and pushing for transparency regarding a planned bus lane on Colorado Boulevard due to potential disruptions to the community and local businesses.](https://x.com/jessezwick/status/2123974480414556176)
+
+
+### San Jose
+
+* [Alex Armlovich highlights San Jose's urban challenges, warning urbanists that innovation is a metropolitan, not just urban, phenomenon and criticizing the notion that density bans equate to better cities.](https://x.com/aarmlovi/status/2112556226085327246)
+
+
+
+
 
 
 ## Philadelphia
@@ -263,6 +314,25 @@ Hudson planning board [cut units in half](https://x.com/andrewdfine/status/18243
 
 * [Daniel Trubman (@dmtrubman) refutes the argument that building more housing causes overcrowded schools, highlighting data that shows a steady decline in NYC's school-age student population.](https://x.com/dmtrubman/status/2046274212143263762)
 - Bronx CB11 [protests supportive housing](https://x.com/maxdubler/status/2033259978971361765)
+* [Chris Goldammer (@floor_per_area) debunks the "infinite demand" argument against upzoning NYC, explaining that empirical research disproves it and that even if true, it would actually result in infinite welfare gains.](https://x.com/floor_per_area/status/2078519661524631635)
+
+* Paul Williams posts [a cheeky thread](https://x.com/PEWilliams_/status/2078180298848702853) showing all the Republicans in the city who are pro-housing
+
+	* [Paul E. Williams challenges the notion that conservatives support property development by offering $1,000 to the Manhattan Institute if they can get a single New York Republican legislator to vote in favor of YIMBY legislation.](https://x.com/LinkofSunshine/status/2079678192931975342)
+
+* [NickFrank40 highlights how Queens homeowners rejected factual evidence that transit expansion increases property values, illustrating the irrational bias inherent in NIMBYism.](https://x.com/NickyFrank30/status/2089089763663823153)
+
+* [NYC Council Members Nantasha Williams and Robert Holden face backlash for dismissing a voter-approved housing ballot measure, with Holden claiming voters "aren't smart enough" to understand the propositions.](https://x.com/dahvnyc/status/2085775133738705346)
+
+	- I add [a reply from Robert Holden](https://x.com/HandNF/status/2085831678392664196) confirming that voters aren’t smart enough
+
+* [NYC is implementing a law that restricts the concentration of bars and restaurants, limiting their presence within a 2-block radius to address potential public interest concerns.](https://x.com/LinkofSunshine/status/2095654391210463577)
+
+* [Sam (@samd.bsky.social) observed a NIMBY's conspiracy theories regarding bike lanes, highlighting how such viewpoints can stem from unfounded anxieties and potentially financial motives.](https://bsky.app/profile/samd.bsky.social/post/3n223yjju222p)
+
+
+
+
 
 ## Washington DC
 - McMillian "Park" was a Water Treatment plant that tried to stop development but has been since [turned into a redeveloped park](https://x.com/mattyglesias/status/1829874100359348681)
@@ -291,6 +361,11 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 * [A US Congressman intervened to block a 70-unit housing development in Boston, citing a lack of parking despite its proximity to public transportation, highlighting a broader issue of unequal parking regulations in the city.](https://x.com/StatisticUrban/status/1917929495782474031)
 * [MaineJumbo calls out Boston Sand & Gravel's "unhinged" court filing warning that pedestrian deaths are "inevitable" if new housing is built next to their Charlestown plant.](https://x.com/MassJumbo/status/2043679609967841590)
 * [ConnectedSF shared updates on a local protest opposing the proposed 25-story Marina Safeway Development, urging residents to sign a petition against the fast-tracked AB 2011 approval.](https://x.com/ConnectedSF/status/2039404758335939050)
+* [Boston Mayor Wu's policies, specifically expanding inclusionary zoning, may be hindering housing development, according to her own consultants.](https://x.com/3_under_scores_/status/2106132416029213004)
+
+* [Alex Armlovich discusses concerns about Boston's planning, alleging Mayor Wu prioritizes investor appeal over housing development and implements slow rezoning processes, leading to dissatisfaction among progress supporters.](https://x.com/aarmlovi/status/2115075743323447540)
+
+
 
 
 ## Bozeman
@@ -316,6 +391,10 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 * [Old Town residents in a 42-story condo are suing to halt the construction of a 36-story residential tower, arguing it is out of character for the neighborhood.](https://x.com/jessezorr/status/1945693465070764254)
 - Chicago [demands unions](https://x.com/jasonc_nc/status/1970605299678790068) for ADU construction
 - Chicago demands $750K [per affordable unit](https://x.com/AlecStapp/status/1970588836083146928) 
+* [Joseph Miscimarra suggests that critics of the O'Hare Flyer train lack valid reasons for opposition, citing accusations that opponents are fabricating arguments regarding travel time to downtown Chicago when uber is still needed.](https://x.com/jmisci/status/2123891430380953992)
+
+
+
 
 ## South Dakota
 - Warming Center [denied for the homeless](https://x.com/leahfrombklyn/status/1880073273184252078) that the church wanted buth the government denied a permit
@@ -325,15 +404,30 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 - Hospital project to add 180 beds [protested](https://x.com/lawsonhmansell/status/1902076371561521384?t=qo5Z3e-tCtnIgqQwmOiBug&s=19)
 * [To save Waldac Farm, the last dairy farm in Mannington Township, the Cadwallader family is seeking a planning board variance for a 300-acre solar project amid local environmental concerns.](https://www.instapaper.com/read/2010396592)
 * [Eric Allen Conner (@eaconner) highlights how the Mount Laurel doctrine combats exclusionary zoning and NIMBY attitudes that attempt to block affordable housing under the guise of fighting overdevelopment.](https://x.com/eaconner/status/2043128200948044198)
+* [User @3_under_scores_ contrasts NYC's plans to sell development rights on city-owned land to build housing with Jersey City's decision to cancel major housing projects on city parking lots.](https://x.com/3_under_scores_/status/2059769988936860155)
+
+
 
 
 ## Canada
 - British Columbia conservatives [want to preserve single-family housing](https://x.com/yhdistyminen/status/1837933008709374438)
 
+
+### Toronto
+
+* [@observinthecity criticizes NIMBYs who tried to block a newly approved 11-story Tibetan monastery and housing development in Parkdale to save a 150-year-old tree.](https://x.com/observinthecity/status/2084391304532824423)
+
+
+
+
 ### Vancouver
 - About [80% of the city](https://x.com/HousingSpock/status/1802822110768951597) is zoned for SFH only
 - [White-splaining indigenous heritage](https://x.com/Khelsilem/status/1844438857787507016)
 - Vacancy rate [is about 0.5%](https://x.com/ArmandDoma/status/1855121662070476940)
+* [Dakotah Nielsen criticizes the cancellation of Vancouver's '15-minute city' Villages Plan, arguing that prioritizing suburban sprawl over walkable European-style urban design harms community and family life.](https://x.com/DakotahNielsen/status/2082507457612652737)
+
+
+
 
 ## Minnesota
 - Minneapolis construction plan sued by NIMBYs to stop it. The state Supreme Court [won't hear their appeal](https://x.com/mnolangray/status/1826304241688080870).
@@ -380,6 +474,9 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 
 - NIMBYs in Austin, Texas [are worried about a new coffee shop](https://x.com/KyleVansice/status/1975200564477829180) which might open
 - Irving, Texas [demands new apartment luxuries](https://x.com/YIMBYLAND/status/1963274534259171345) like dog parks and yoga studios to block cheap housing
+* [Alex Armlovich highlights a perfect "QT landmine" where Adam Loewy's sarcastic assumption about John Arnold's NIMBYism backfires, as Arnold is actually a major donor to activists building triplexes in Houston.](https://x.com/aarmlovi/status/2091528452243370093)
+
+
 
 
 ## Michigan
@@ -433,6 +530,16 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 
 - Olympic Village residents in Canada [try to block a 4-story elementary school](https://x.com/StatisticUrban/status/1965975738366177323) 
 
+## Germany
+
+* [Lux_Stella highlights a post by actsmaniac confirming that Berlin's anti-gentrification measures restrict luxury modernization, such as high-end fittings and second bathrooms, to prevent rent increases and resident displacement.](https://x.com/Lux_Stella_/status/2089293487162249499)
+
+* [A viral Financial Times comment shared by @actsmaniac illustrates how Berlin's rent control policies distort the housing market, forcing landlords like Ping Ping to make inefficient allocation choices to mitigate long-term tenant risks.](https://x.com/actsmaniac/status/2082505467046056388)
+
+
+
+
+
 ## Other cities 
 - Charlotte City council [pushes against tall structures](https://x.com/Tesho13/status/1792893944000340439?t=oKQOw5xZtYX8-jpcHOK-0A&s=19)
 - Paris residents at the time [opposed the Eiffel Tower](https://x.com/JohnArnoldFndtn/status/1820873197106991253)
@@ -441,9 +548,30 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 ### London
 * [In response to @actsmaniac's critique that modern communists offer only resentment, @lyrasie defends her anger as a justified reaction to systemic financial exploitation in London.](https://x.com/actsmaniac/status/2033925627804266747)
 * [Hayden (@the_transit_guy) criticizes the decision to bury HS2 train tracks under a field to appease UK NIMBYs complaining about 'visual blight' as an absolute absurdity in modern rail history.](https://x.com/the_transit_guy/status/2074119169654542720)
+* [According to @bigseb31213 and @Ben_A_Hopkinson, London's annual housing starts have plummeted to just over 4,000 units, causing housing affordability to collapse as supply fails to meet demand.](https://x.com/bigseb31213/status/2073067727430803904)
+
+
+
 
 ## Political Coalition
 It should also be noted that extreme-right MAGA folks [do not support building homes](https://twitter.com/TheOmniZaddy/status/1569741117234503680).
+
+* [M. Nolan Gray argues that the refusal of blue states to build housing is driving population loss, resulting in a projected decline in electoral seats in the 2030 apportionment forecast.](https://x.com/mnolangray/status/2073425028251881689)
+
+* [Max Dubler criticizes NIMBYs for claiming new housing developments lead to overcrowded schools, pointing out that public school enrollment in Massachusetts has actually hit a 30-year low.](https://x.com/maxdubler/status/2052095790223614442)
+
+* [Aaron Freedman argues that zoning is not socialism but a form of planning rooted in the Progressive movement's vision to order the chaos of laissez-faire.](https://x.com/freedaaron/status/2074686750174085509)
+
+* [Paul E Williams criticized Tom Perriello for validating a constituent's conspiratorial claims that transmission line radiation harms crops and livestock.](https://x.com/PEWilliams_/status/2091292721314947298)
+
+* [Politics & Education highlights the irony of NIMBYism among seniors who fiercely oppose the construction of the very housing developments they desperately need.](https://x.com/PoliticsAndEd/status/2090458676838699225)
+
+* [M. Nolan Gray advocates for overturning Euclid v. Ambler, arguing the landmark Supreme Court decision constitutionalized exclusionary zoning and created centrally planned cities optimized for class-based segregation.](https://x.com/mnolangray/status/2085793670133915920)
+
+* [Nick Felker (@felker.dev) argues that the urgent need for nationwide electrification and transmission lines must take priority over individual objections to clean energy infrastructure.](https://bsky.app/profile/felker.dev/post/3mtpovtigpk2g)
+
+
+
 
 ## Economics
 - Fred Trump promoted the 1961 NYC downzoning [to reduce competition](https://x.com/OpenNYForAll/status/1828858444574531883)

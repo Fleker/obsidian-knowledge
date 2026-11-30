@@ -11,6 +11,7 @@ The US Digital Service has transformed into this organization whose main goal se
 - Actual savings [were negative](https://x.com/besttrousers/status/1955682803804168351) 
 - They fired the staff at the National Weather Service [and then emergency hired people back](https://x.com/RARohde/status/1952766977010803183) 
 - Firing entry-level staff required well-paid scientists to do banal work at National Parks, similar to how Mao sent intellectuals to the countryside, a sort of [MAGA Maoism](https://x.com/McReynoldsJoe/status/1951027833263816821) 
+* [A GAO report revealed a $9.5 billion cost to the Trump administration in 2025 due to federal employees not working, prompting discussion online.](https://x.com/ArmandDoma/status/2100344606236017072)
 
 > Written with [StackEdit](https://stackedit.io/).
 <!--stackedit_data:

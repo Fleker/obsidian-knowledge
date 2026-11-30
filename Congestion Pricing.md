@@ -169,6 +169,7 @@ In addition, New Jersey [sued](https://www.nytimes.com/2024/12/31/nyregion/conge
 - Traffic is also down in [other boroughs](https://x.com/bfurnas/status/1935340620802851221)
 * [Lower Manhattan's commercial vehicle travel times varied after congestion pricing, with a majority experiencing no change or improvement, highlighting the hidden costs of subsidized infrastructure.](https://x.com/Boenau/status/1990197568123642258)
 * [A recent study found that NYC's congestion pricing plan may negatively impact South Bronx air quality, with minimal change observed in most monitored areas and a slight increase registered in a few, raising concerns about environmental equity and the lack of comprehensive data. Eric Thor (@ericedwardthor) questioned the study's methodology.](https://x.com/ericedwardthor/status/2053992603150876789)
+* [@sam_d_1995 highlights a new study showing that New York City's congestion pricing program improved EMS response times by 5-6%, demonstrating a critical life-saving benefit.](https://x.com/sam_d_1995/status/2074135261902970954)
 
 ## USDOT Lawsuit against congestion pricing
 
