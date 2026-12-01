@@ -45,6 +45,8 @@ This will go [from Raleigh to Richmond](https://x.com/Amtrak/status/181038839729
 * Mardi Gras line that restarted [at double projected ridership](https://x.com/ThunderWolf08/status/1997532553885192608)
 * [This 1970s Amtrak advertisement promotes train travel as a solution to the rising cost of gasoline during the energy crisis, highlighting its affordability and convenience compared to driving.](https://x.com/berkie1/status/2030802870258294851)
 * [Ryan Deto shared that Amtrak confirmed a second daily Pennsylvanian train service connecting Pittsburgh to Harrisburg, Philadelphia, and New York City starting later this year.](https://x.com/RyanDeto/status/2084630499650077070)
+- The doubling of Pennsylvanian frequency [doubled ridership](https://x.com/RailroadRaccoon/status/2125738833417232656) 
+- In 2026, Amtrak saw [7.4% growth](https://x.com/jahorne/status/2125391000029790328) in customers, hitting a record year
 
 
 

@@ -89,6 +89,19 @@ The community who gets an input are wealthy, white, and old.
 * [Michael Wiebe praises LMW for updating their paper to clarify that housing supply expansions reduce prices, preventing NIMBYs from misinterpreting their research.](https://x.com/michael_wiebe/status/2052074446190530841)
 	* [Jordan Weissmann (@JHWeissmann) highlights that a landmark anti-YIMBY housing policy paper relied on a faulty machine learning algorithm that incorrectly attributed zoning reforms to the wrong cities.](https://x.com/JHWeissmann/status/2052860030932668625)
 
+## Sprawl
+Suburban sprawl is [directly tied to car use](https://twitter.com/yhdistyminen/status/1788602079683998108). More cars require more parking (see <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Parking Mandates</span>) which take up an ever-growing amount of land. Suburban areas [have higher costs for everything](https://twitter.com/augustAP12/status/1781791437853511997), often leeching off city taxpayers.
+
+## Legal Failures
+When a group in Raleigh failed their NIMBY lawsuit, the judge [ordered them to pay the developer's legal fees](https://twitter.com/LeoniaBatlan/status/1788190272691519756.).
+
+
+## Energy NIMBYism
+- A [half-billion transmission line project through Mississippi](https://twitter.com/kevindstevens/status/1784654719417294934) has been blocked by a judge
+- Sierra Club [sued a clean energy project](https://twitter.com/AlecStapp/status/1783299480546099692) in Maine.
+- “The highest litigation rate is in solar energy projects, nearly two-thirds of which are litigated." from [this study](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4498938)
+
+
 ## California
 - The second-home mortage interest tax deduction [costs $200m a year](https://twitter.com/Muhammad_Speaks/status/1788634672307765528) 
 - Blocked [the demolition of a power plant](https://twitter.com/mattyglesias/status/1783271696197120322) because it'd lead to housing on that lot
@@ -124,6 +137,7 @@ The community who gets an input are wealthy, white, and old.
 
 * [Marin County NIMBY's are opposing affordable housing projects while publicly claiming a commitment to social integration, sparking cynicism regarding their motivations.](https://bsky.app/profile/resnikoff.bsky.social/post/3mwlgyxv35c2c)
 
+- Rodney Rosenstein, CEO of a homeless services charity, [was arrested](https://x.com/constans/status/2122804740694385073) for scamming tenants and the government
 
 
 
@@ -212,39 +226,106 @@ An organization seemingly committed to preserving property values through malice
 
 
 
+## Connecticut
+- Density allowed in Orange, CT if [senior housing only](https://x.com/JosephPolitano/status/1835724282778841367)
+
+
+## Georgia
+- Atlanta city officials [caught taking bribes](https://x.com/maxdubler/status/1842214521005621456) for building permits
+
+
+## Illinois
+- Old white homeowners [reject residential development](https://x.com/jasoncoxnc/status/1837828933149921545) in St. Fox
+- Chicago urban planning [relies on aldermans](https://x.com/maxdubler/status/1859635020136415454)
+* [A Twitter user expresses concern about a proposed 57-unit apartment building in Chicago, labeling it as 'dumping' people into a neighborhood, while Abundant Housing Illinois highlights the potential benefits like increased housing and property tax revenue.](https://x.com/zyudhishthu/status/1953082044478611953)
+* [Old Town residents in a 42-story condo are suing to halt the construction of a 36-story residential tower, arguing it is out of character for the neighborhood.](https://x.com/jessezorr/status/1945693465070764254)
+- Chicago [demands unions](https://x.com/jasonc_nc/status/1970605299678790068) for ADU construction
+- Chicago demands $750K [per affordable unit](https://x.com/AlecStapp/status/1970588836083146928) 
+* [Joseph Miscimarra suggests that critics of the O'Hare Flyer train lack valid reasons for opposition, citing accusations that opponents are fabricating arguments regarding travel time to downtown Chicago when uber is still needed.](https://x.com/jmisci/status/2123891430380953992)
+
+### Chicago
+
+- Old Town residents protest 36-story residential building [after 10 community meetings](https://x.com/mollyfleck/status/1945303110009704829)
+* [Richard Day on Substack critiques Chicago's Department of Housing for its persistently high per-unit construction costs for affordable housing, which severely limits the number of units built.](https://www.instapaper.com/read/2005771562)
+- Mike Quigley [celebrates](https://x.com/joshWankowski/status/2125383161068548111) Amtrak cancelling a project to build a new transit facility in Bridgeport
 
 
 
-## Philadelphia
-- [Opposing grocery stores](https://x.com/yhdistyminen/status/1825296344971706820) with fears of gentrification
-- [The neighbors would say yes. The lot is better than a 100 plus unit building of renters who don’t always treat long term and older residents well.](https://x.com/angrypsulib/status/1827891228215554467)
-- Rejection of [lightly dense TOD housing](https://x.com/lwbart95/status/1833544201725686274)
-- It's easier to [build a smoke shop than a cafe](https://x.com/aarmlovi/status/1833886300815896760)
-- Former councilmember Maria Sanchez says [empty lots are better than renters](https://x.com/angrypsulib/status/1827891228215554467)
-- Penn State students [protest high rise](https://x.com/ArmandDoma/status/1858393697001345242) replacing a McDonalds
-- Downzoning proposed [to reduce housing costs](https://x.com/jongeeting/status/1854906058973556962)
-* [The Philadelphia Land Bank's decision to stall a project of 30 affordable homes in the 7th District, despite having hundreds of vacant lots, is being criticized as a blockage of Mayor Parker's affordable housing vision and a missed opportunity to put land back into use.](https://x.com/nextphlmayor/status/1965765736120426598)
-* [A Philadelphia comedy club's dream of operating was denied by the zoning board due to a tied vote, despite neighborhood support, highlighting the challenges small businesses face navigating bureaucratic processes.](https://x.com/dmtrubman/status/1948130264061763709)
-* [Philadelphia's Historical Commission rejected a proposal for townhouses on the former St. Laurentius Church site in Fishtown, potentially preserving the vacant lot as surface parking after a previous apartment conversion plan stalled due to NIMBYism.](https://x.com/dmtrubman/status/1914705199853085039)
-* [Philadelphia's Historical Commission rejected a proposal for townhouses on the former St. Laurentius Church site in Fishtown, potentially preserving the vacant lot as surface parking after a previous apartment conversion plan stalled due to NIMBYism.](https://x.com/dmtrubman/status/1914705199853085039)
-- ["Daniel Trubman points out that a proposed development on a vacant lot is near Fairmount Park, emphasizing that the area already has ample green space, contrasting with potential NIMBY arguments."](https://x.com/dmtrubman/status/1917355624213496264)
-* [TheOmniZaddy argues that government-led public housing development is the solution, criticizing delays and cost increases in a 100% affordable housing project, with some labeling the situation likened to the Tuskegee Syphilis Experiment.](https://x.com/TheOmniZaddy/status/1919391983899930853)
-* [A community garden replaced a 51-unit apartment building after facing NIMBYism, highlighting the complex dynamics of urban development and community opposition.](https://x.com/yhdistyminen/status/1919915126125187449)
-* [A Philadelphia councilman is appealing a Zoning Board of Adjustment decision that allowed the Philadelphia Housing Authority (PHA) to proceed with a public housing project in Strawberry Mansion, sparking debate about YIMBY movements and profit-driven zoning changes versus affordable housing solutions.](https://x.com/yhdistyminen/status/1931425310458978537)
-* [Philadelphia's housing policy is contested, with developers pushing for low-income housing while tenant activists remain largely silent, leading to legal challenges regarding funding.](https://x.com/yhdistyminen/status/1933531834899366058)
-* Tenant association fights [affordable housing](https://x.com/yhdistyminen/status/1994554955760636397) in the <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Philadelphia</span> “poop building”
-* Philadelphia residents [don’t know what to do with an abandoned lot](https://x.com/ninthhostage/status/1965087164993282390) 
-* [A Philadelphia City Council appointee board voted against affordable housing, highlighting potential conflicts of interest and raising questions about the council's commitment to affordable housing initiatives.](https://x.com/JohnnyWalsh__/status/2032110858508107855)
+## Massachusetts
+- Governor claims [state is full](https://x.com/macsquirelera/status/1816522770098045194)
+- [Helping the homeless versus loving your neighbor](https://x.com/bill_shaner/status/1827766885242548686)
+- 60-unit multifamily project is [scaled back to 2 SFHs](https://x.com/berkie1/status/1831140397998878821)
+- In Massachusetts, high-rise buildings [are limited to 70 feet](https://x.com/berkie1/status/1974800933008580924), preventing two additional floors of housing
+
+### Boston
+- Wants to [force a bakery to close at 5PM](https://twitter.com/universalhub/status/1783186187156365383)
+- The people who show up to Boston planning meetings [are overwhelmingly old white homeowners](https://x.com/cmorr0w/status/1826951159594049620)
+* [A US Congressman intervened to block a 70-unit housing development in Boston, citing a lack of parking despite its proximity to public transportation, highlighting a broader issue of unequal parking regulations in the city.](https://x.com/StatisticUrban/status/1917929495782474031)
+* [MaineJumbo calls out Boston Sand & Gravel's "unhinged" court filing warning that pedestrian deaths are "inevitable" if new housing is built next to their Charlestown plant.](https://x.com/MassJumbo/status/2043679609967841590)
+* [ConnectedSF shared updates on a local protest opposing the proposed 25-story Marina Safeway Development, urging residents to sign a petition against the fast-tracked AB 2011 approval.](https://x.com/ConnectedSF/status/2039404758335939050)
+* [Boston Mayor Wu's policies, specifically expanding inclusionary zoning, may be hindering housing development, according to her own consultants.](https://x.com/3_under_scores_/status/2106132416029213004)
+
+* [Alex Armlovich discusses concerns about Boston's planning, alleging Mayor Wu prioritizes investor appeal over housing development and implements slow rezoning processes, leading to dissatisfaction among progress supporters.](https://x.com/aarmlovi/status/2115075743323447540)
 
 
-### Spruce Hill Community Association
-- A Philadelphia group devoted to [preserving single family housing](https://twitter.com/yhdistyminen/status/1780233305398415738?t=BqUOT6ivUZUO2_SmKbKkEQ&s=19)
 
-## Sprawl
-Suburban sprawl is [directly tied to car use](https://twitter.com/yhdistyminen/status/1788602079683998108). More cars require more parking (see <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Parking Mandates</span>) which take up an ever-growing amount of land. Suburban areas [have higher costs for everything](https://twitter.com/augustAP12/status/1781791437853511997), often leeching off city taxpayers.
 
-## Legal Failures
-When a group in Raleigh failed their NIMBY lawsuit, the judge [ordered them to pay the developer's legal fees](https://twitter.com/LeoniaBatlan/status/1788190272691519756.).
+## Bozeman
+- Bob Brigham [regularly makes death threats](https://twitter.com/StatisticUrban/status/1783100131195121879) to political officials
+
+
+
+
+
+
+
+## Minnesota
+- Minneapolis construction plan sued by NIMBYs to stop it. The state Supreme Court [won't hear their appeal](https://x.com/mnolangray/status/1826304241688080870).
+
+
+
+
+
+## Hawaii
+- The Sierra club [sued to prevent rebuilding](https://x.com/tahrajirari/status/1878875908423192984) after large forest fires there. Called housing deregulation "genocide".
+* [The Sierra Club and ACLU sued the Governor of Hawaii to halt an executive order aimed at expediting rebuilding after the devastating Maui fires, with only 6 of 2000 homes rebuilt in a year and a half due to permitting issues.](https://x.com/ArmandDoma/status/1934251115148910912)
+
+
+## Indiana
+
+* [Indiana has banned light rail, potentially hindering billions in development, prompting calls for repeal.](https://x.com/TheGreeneBJ/status/2022313461498147304)
+
+
+
+
+## Michigan
+
+- NIMBYs in a dying Michigan town [vote to reject manufacturing plant](https://x.com/StatisticUrban/status/1934312202837573712) 
+
+
+
+## Maryland
+
+* [The Frederick County Council is holding a second vote on a proposed overlay zoning district to limit major development around Sugarloaf Mountain, building upon the existing Sugarloaf Treasured Landscape Management Plan.](https://www.instapaper.com/read/2008863330)
+* [Frederick County residents expressed environmental and infrastructure concerns regarding the Eastalco development proposal within the Livable Frederick comprehensive plan.](https://www.instapaper.com/read/2008863120)
+
+## Missouri
+
+* [Hunter (@StatisticUrban) argues that permanently freezing property taxes distorts housing markets and guts local services, citing St. Charles County's rejection of Proposition RT.](https://x.com/StatisticUrban/status/2042408122468409496)
+
+
+## Nevada
+- From [a Reno case study](https://x.com/OldUrbanist/status/1834259857957855632):
+> each additional 10' of mandated frontage adds $60,000 to the cost of a home. Homes on lots of 4k sq. ft. or less (legal in less than 10% of Reno's residential area) were valued at $343k, while those on lots of 5k-7k were $461k.
+
+
+## New Jersey
+- Hospital project to add 180 beds [protested](https://x.com/lawsonhmansell/status/1902076371561521384?t=qo5Z3e-tCtnIgqQwmOiBug&s=19)
+* [To save Waldac Farm, the last dairy farm in Mannington Township, the Cadwallader family is seeking a planning board variance for a 300-acre solar project amid local environmental concerns.](https://www.instapaper.com/read/2010396592)
+* [Eric Allen Conner (@eaconner) highlights how the Mount Laurel doctrine combats exclusionary zoning and NIMBY attitudes that attempt to block affordable housing under the guise of fighting overdevelopment.](https://x.com/eaconner/status/2043128200948044198)
+* [User @3_under_scores_ contrasts NYC's plans to sell development rights on city-owned land to build housing with Jersey City's decision to cancel major housing projects on city parking lots.](https://x.com/3_under_scores_/status/2059769988936860155)
+
+
 
 ## New York State
 - $300/1 bd affordable housing for mentally ill veterans [blocked](https://www.nytimes.com/2024/10/09/nyregion/southampton-affordable-housing.html) by Southampton. The lot is curretly a homeless encampment.
@@ -329,145 +410,59 @@ Hudson planning board [cut units in half](https://x.com/andrewdfine/status/18243
 * [NYC is implementing a law that restricts the concentration of bars and restaurants, limiting their presence within a 2-block radius to address potential public interest concerns.](https://x.com/LinkofSunshine/status/2095654391210463577)
 
 * [Sam (@samd.bsky.social) observed a NIMBY's conspiracy theories regarding bike lanes, highlighting how such viewpoints can stem from unfounded anxieties and potentially financial motives.](https://bsky.app/profile/samd.bsky.social/post/3n223yjju222p)
+- Environmentalists [are suing](https://x.com/LinkofSunshine/status/2125638894238716284) to stop housing being built on empty lots in <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Greenpoint</span>
 
-
-
-
-
-## Washington DC
-- McMillian "Park" was a Water Treatment plant that tried to stop development but has been since [turned into a redeveloped park](https://x.com/mattyglesias/status/1829874100359348681)
-- Michelin-star restaurant Indigo [not opening new location](https://x.com/dcyimbys/status/1943045278803583266)
-* [A publicly funded affordable housing project in Washington, D.C. cost $800,000 per unit, significantly more than a nearby market-rate building built by the same developer for $350,000 per unit, raising concerns about cost efficiency. ](https://x.com/maxdubler/status/1930996792541225275)
-	* [Bobby Fijan highlights the stark contrast in construction costs, noting that affordable housing units are being built for $1.2 million each, while market-rate units in the same development cost significantly less, raising questions about cost efficiency.](https://x.com/bobbyfijan/status/1930989149009404132)
-* [DC planners are intentionally planning for a housing shortage, openly admitting to this strategy in their draft Future Land Use Map for the 'DC 2050' Comprehensive Plan rewrite.](https://x.com/aarmlovi/status/2034386314024370502)
-
-
-## Netherlands
-The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDonovan/status/1787790509420970002) due to a lack of construction.
-
-## Energy NIMBYism
-- A [half-billion transmission line project through Mississippi](https://twitter.com/kevindstevens/status/1784654719417294934) has been blocked by a judge
-- Sierra Club [sued a clean energy project](https://twitter.com/AlecStapp/status/1783299480546099692) in Maine.
-
-## Massachusetts
-- Governor claims [state is full](https://x.com/macsquirelera/status/1816522770098045194)
-- [Helping the homeless versus loving your neighbor](https://x.com/bill_shaner/status/1827766885242548686)
-- 60-unit multifamily project is [scaled back to 2 SFHs](https://x.com/berkie1/status/1831140397998878821)
-- In Massachusetts, high-rise buildings [are limited to 70 feet](https://x.com/berkie1/status/1974800933008580924), preventing two additional floors of housing
-
-### Boston
-- Wants to [force a bakery to close at 5PM](https://twitter.com/universalhub/status/1783186187156365383)
-- The people who show up to Boston planning meetings [are overwhelmingly old white homeowners](https://x.com/cmorr0w/status/1826951159594049620)
-* [A US Congressman intervened to block a 70-unit housing development in Boston, citing a lack of parking despite its proximity to public transportation, highlighting a broader issue of unequal parking regulations in the city.](https://x.com/StatisticUrban/status/1917929495782474031)
-* [MaineJumbo calls out Boston Sand & Gravel's "unhinged" court filing warning that pedestrian deaths are "inevitable" if new housing is built next to their Charlestown plant.](https://x.com/MassJumbo/status/2043679609967841590)
-* [ConnectedSF shared updates on a local protest opposing the proposed 25-story Marina Safeway Development, urging residents to sign a petition against the fast-tracked AB 2011 approval.](https://x.com/ConnectedSF/status/2039404758335939050)
-* [Boston Mayor Wu's policies, specifically expanding inclusionary zoning, may be hindering housing development, according to her own consultants.](https://x.com/3_under_scores_/status/2106132416029213004)
-
-* [Alex Armlovich discusses concerns about Boston's planning, alleging Mayor Wu prioritizes investor appeal over housing development and implements slow rezoning processes, leading to dissatisfaction among progress supporters.](https://x.com/aarmlovi/status/2115075743323447540)
-
-
-
-
-## Bozeman
-- Bob Brigham [regularly makes death threats](https://twitter.com/StatisticUrban/status/1783100131195121879) to political officials
-
-## Ohio
-- Small Town [bans solar energy](https://x.com/taragolshan/status/1810334241118363973)
-- Cincinatti tries to [block mid-rise development](https://x.com/cornoisseur/status/1962917186311217463) on a surface parking lot
-
-## Virginia
-- Judge [blocked Arlington "middle missing"](https://x.com/YIMBYLAND/status/1839767643630248080) on vibes
-- Someone calls upzoning in wealthy Arlington [a poor people removal](https://x.com/yhdistyminen/status/1933215272137339239) and testified as an ‘expert witness’
-- Virginia tries to use zoning [to block fast food chains](https://x.com/jonobri/status/1963001874199576944) to improve health
-
-## Oklahoma
-- Oklahoma home owners [protest development](https://x.com/Blake_Allen13/status/1846978621954466029?t=CkuK7DUESXLIEQtcBbbbnQ&s=19) with malice towards renters
-
-
-## Illinois
-- Old white homeowners [reject residential development](https://x.com/jasoncoxnc/status/1837828933149921545) in St. Fox
-- Chicago urban planning [relies on aldermans](https://x.com/maxdubler/status/1859635020136415454)
-* [A Twitter user expresses concern about a proposed 57-unit apartment building in Chicago, labeling it as 'dumping' people into a neighborhood, while Abundant Housing Illinois highlights the potential benefits like increased housing and property tax revenue.](https://x.com/zyudhishthu/status/1953082044478611953)
-* [Old Town residents in a 42-story condo are suing to halt the construction of a 36-story residential tower, arguing it is out of character for the neighborhood.](https://x.com/jessezorr/status/1945693465070764254)
-- Chicago [demands unions](https://x.com/jasonc_nc/status/1970605299678790068) for ADU construction
-- Chicago demands $750K [per affordable unit](https://x.com/AlecStapp/status/1970588836083146928) 
-* [Joseph Miscimarra suggests that critics of the O'Hare Flyer train lack valid reasons for opposition, citing accusations that opponents are fabricating arguments regarding travel time to downtown Chicago when uber is still needed.](https://x.com/jmisci/status/2123891430380953992)
-
-
-
-
-## South Dakota
-- Warming Center [denied for the homeless](https://x.com/leahfrombklyn/status/1880073273184252078) that the church wanted buth the government denied a permit
-* [@vanillaopinions criticizes NIMBY opposition from the United Neighbors of the 26th Ward against a proposed 31-unit apartment development on a vacant Logan Square parking lot.](https://x.com/vanillaopinions/status/2057815347537875231)
-
-## New Jersey
-- Hospital project to add 180 beds [protested](https://x.com/lawsonhmansell/status/1902076371561521384?t=qo5Z3e-tCtnIgqQwmOiBug&s=19)
-* [To save Waldac Farm, the last dairy farm in Mannington Township, the Cadwallader family is seeking a planning board variance for a 300-acre solar project amid local environmental concerns.](https://www.instapaper.com/read/2010396592)
-* [Eric Allen Conner (@eaconner) highlights how the Mount Laurel doctrine combats exclusionary zoning and NIMBY attitudes that attempt to block affordable housing under the guise of fighting overdevelopment.](https://x.com/eaconner/status/2043128200948044198)
-* [User @3_under_scores_ contrasts NYC's plans to sell development rights on city-owned land to build housing with Jersey City's decision to cancel major housing projects on city parking lots.](https://x.com/3_under_scores_/status/2059769988936860155)
-
-
-
-
-## Canada
-- British Columbia conservatives [want to preserve single-family housing](https://x.com/yhdistyminen/status/1837933008709374438)
-
-
-### Toronto
-
-* [@observinthecity criticizes NIMBYs who tried to block a newly approved 11-story Tibetan monastery and housing development in Parkdale to save a 150-year-old tree.](https://x.com/observinthecity/status/2084391304532824423)
-
-
-
-
-### Vancouver
-- About [80% of the city](https://x.com/HousingSpock/status/1802822110768951597) is zoned for SFH only
-- [White-splaining indigenous heritage](https://x.com/Khelsilem/status/1844438857787507016)
-- Vacancy rate [is about 0.5%](https://x.com/ArmandDoma/status/1855121662070476940)
-* [Dakotah Nielsen criticizes the cancellation of Vancouver's '15-minute city' Villages Plan, arguing that prioritizing suburban sprawl over walkable European-style urban design harms community and family life.](https://x.com/DakotahNielsen/status/2082507457612652737)
-
-
-
-
-## Minnesota
-- Minneapolis construction plan sued by NIMBYs to stop it. The state Supreme Court [won't hear their appeal](https://x.com/mnolangray/status/1826304241688080870).
-
-
-## Georgia
-- Atlanta city officials [caught taking bribes](https://x.com/maxdubler/status/1842214521005621456) for building permits
-
-
-## Connecticut
-- Density allowed in Orange, CT if [senior housing only](https://x.com/JosephPolitano/status/1835724282778841367)
-
-## Nevada
-- From [a Reno case study](https://x.com/OldUrbanist/status/1834259857957855632):
-> each additional 10' of mandated frontage adds $60,000 to the cost of a home. Homes on lots of 4k sq. ft. or less (legal in less than 10% of Reno's residential area) were valued at $343k, while those on lots of 5k-7k were $461k.
-
-
-## Utah
-- Utah residents [protest warming shelter](https://x.com/JosephPolitano/status/1857054628887626187)
-
-## Hawaii
-- The Sierra club [sued to prevent rebuilding](https://x.com/tahrajirari/status/1878875908423192984) after large forest fires there. Called housing deregulation "genocide".
-* [The Sierra Club and ACLU sued the Governor of Hawaii to halt an executive order aimed at expediting rebuilding after the devastating Maui fires, with only 6 of 2000 homes rebuilt in a year and a half due to permitting issues.](https://x.com/ArmandDoma/status/1934251115148910912)
-
-
-## Illinois
-### Chicago
-
-- Old Town residents protest 36-story residential building [after 10 community meetings](https://x.com/mollyfleck/status/1945303110009704829)
-* [Richard Day on Substack critiques Chicago's Department of Housing for its persistently high per-unit construction costs for affordable housing, which severely limits the number of units built.](https://www.instapaper.com/read/2005771562)
 
 ## North Carolina
 
 * [Charleston's compact urban form, a result of historical growth patterns, is highly desirable real estate, contrasting with potential suburban sprawl.](https://x.com/stevemouzon/status/1911096232639881530)
 
-## Washington State
+## Ohio
+- Small Town [bans solar energy](https://x.com/taragolshan/status/1810334241118363973)
+- Cincinatti tries to [block mid-rise development](https://x.com/cornoisseur/status/1962917186311217463) on a surface parking lot
 
-### Seattle
-* [The article highlights a concerning trend where affluent NIMBYs oppose affordable housing projects in their neighborhoods while simultaneously opposing market-rate developments in others, suggesting a broader issue of exclusionary zoning and conflicting priorities. This is exemplified by the ongoing opposition to affordable housing in San Francisco's Mission District despite previous approvals for market-rate projects.](https://x.com/djw172/status/1931752189057507807)
-* Seattle [imposes high energy standards](https://x.com/buildhomez/status/1962218440103739829) without caring about the rise in costs
+## Oklahoma
+- Oklahoma home owners [protest development](https://x.com/Blake_Allen13/status/1846978621954466029?t=CkuK7DUESXLIEQtcBbbbnQ&s=19) with malice towards renters
+
+
+## Pennsylvania
+
+### Philadelphia
+- [Opposing grocery stores](https://x.com/yhdistyminen/status/1825296344971706820) with fears of gentrification
+- [The neighbors would say yes. The lot is better than a 100 plus unit building of renters who don’t always treat long term and older residents well.](https://x.com/angrypsulib/status/1827891228215554467)
+- Rejection of [lightly dense TOD housing](https://x.com/lwbart95/status/1833544201725686274)
+- It's easier to [build a smoke shop than a cafe](https://x.com/aarmlovi/status/1833886300815896760)
+- Former councilmember Maria Sanchez says [empty lots are better than renters](https://x.com/angrypsulib/status/1827891228215554467)
+- Penn State students [protest high rise](https://x.com/ArmandDoma/status/1858393697001345242) replacing a McDonalds
+- Downzoning proposed [to reduce housing costs](https://x.com/jongeeting/status/1854906058973556962)
+* [The Philadelphia Land Bank's decision to stall a project of 30 affordable homes in the 7th District, despite having hundreds of vacant lots, is being criticized as a blockage of Mayor Parker's affordable housing vision and a missed opportunity to put land back into use.](https://x.com/nextphlmayor/status/1965765736120426598)
+* [A Philadelphia comedy club's dream of operating was denied by the zoning board due to a tied vote, despite neighborhood support, highlighting the challenges small businesses face navigating bureaucratic processes.](https://x.com/dmtrubman/status/1948130264061763709)
+* [Philadelphia's Historical Commission rejected a proposal for townhouses on the former St. Laurentius Church site in Fishtown, potentially preserving the vacant lot as surface parking after a previous apartment conversion plan stalled due to NIMBYism.](https://x.com/dmtrubman/status/1914705199853085039)
+* [Philadelphia's Historical Commission rejected a proposal for townhouses on the former St. Laurentius Church site in Fishtown, potentially preserving the vacant lot as surface parking after a previous apartment conversion plan stalled due to NIMBYism.](https://x.com/dmtrubman/status/1914705199853085039)
+- ["Daniel Trubman points out that a proposed development on a vacant lot is near Fairmount Park, emphasizing that the area already has ample green space, contrasting with potential NIMBY arguments."](https://x.com/dmtrubman/status/1917355624213496264)
+* [TheOmniZaddy argues that government-led public housing development is the solution, criticizing delays and cost increases in a 100% affordable housing project, with some labeling the situation likened to the Tuskegee Syphilis Experiment.](https://x.com/TheOmniZaddy/status/1919391983899930853)
+* [A community garden replaced a 51-unit apartment building after facing NIMBYism, highlighting the complex dynamics of urban development and community opposition.](https://x.com/yhdistyminen/status/1919915126125187449)
+* [A Philadelphia councilman is appealing a Zoning Board of Adjustment decision that allowed the Philadelphia Housing Authority (PHA) to proceed with a public housing project in Strawberry Mansion, sparking debate about YIMBY movements and profit-driven zoning changes versus affordable housing solutions.](https://x.com/yhdistyminen/status/1931425310458978537)
+* [Philadelphia's housing policy is contested, with developers pushing for low-income housing while tenant activists remain largely silent, leading to legal challenges regarding funding.](https://x.com/yhdistyminen/status/1933531834899366058)
+* Tenant association fights [affordable housing](https://x.com/yhdistyminen/status/1994554955760636397) in the <span class="private-link" title="This page is private" style="color: #94a3b8; cursor: not-allowed; text-decoration: dashed underline;">Philadelphia</span> “poop building”
+* Philadelphia residents [don’t know what to do with an abandoned lot](https://x.com/ninthhostage/status/1965087164993282390) 
+* [A Philadelphia City Council appointee board voted against affordable housing, highlighting potential conflicts of interest and raising questions about the council's commitment to affordable housing initiatives.](https://x.com/JohnnyWalsh__/status/2032110858508107855)
+
+
+#### Spruce Hill Community Association
+- A Philadelphia group devoted to [preserving single family housing](https://twitter.com/yhdistyminen/status/1780233305398415738?t=BqUOT6ivUZUO2_SmKbKkEQ&s=19)
+
+
+
+
+## Rhode Island
+
+- People in Rhode Island support homeless shelters [but not in their neighborhood](https://x.com/ArmandDoma/status/1967767827265491238) 
+
+
+## South Dakota
+- Warming Center [denied for the homeless](https://x.com/leahfrombklyn/status/1880073273184252078) that the church wanted buth the government denied a permit
+* [@vanillaopinions criticizes NIMBY opposition from the United Neighbors of the 26th Ward against a proposed 31-unit apartment development on a vacant Logan Square parking lot.](https://x.com/vanillaopinions/status/2057815347537875231)
 
 
 ## Texas
@@ -477,35 +472,65 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 * [Alex Armlovich highlights a perfect "QT landmine" where Adam Loewy's sarcastic assumption about John Arnold's NIMBYism backfires, as Arnold is actually a major donor to activists building triplexes in Houston.](https://x.com/aarmlovi/status/2091528452243370093)
 
 
+## Utah
+- Utah residents [protest warming shelter](https://x.com/JosephPolitano/status/1857054628887626187)
 
 
-## Michigan
+## Virginia
+- Judge [blocked Arlington "middle missing"](https://x.com/YIMBYLAND/status/1839767643630248080) on vibes
+- Someone calls upzoning in wealthy Arlington [a poor people removal](https://x.com/yhdistyminen/status/1933215272137339239) and testified as an ‘expert witness’
+- Virginia tries to use zoning [to block fast food chains](https://x.com/jonobri/status/1963001874199576944) to improve health
 
-- NIMBYs in a dying Michigan town [vote to reject manufacturing plant](https://x.com/StatisticUrban/status/1934312202837573712) 
+## Washington DC
+- McMillian "Park" was a Water Treatment plant that tried to stop development but has been since [turned into a redeveloped park](https://x.com/mattyglesias/status/1829874100359348681)
+- Michelin-star restaurant Indigo [not opening new location](https://x.com/dcyimbys/status/1943045278803583266)
+* [A publicly funded affordable housing project in Washington, D.C. cost $800,000 per unit, significantly more than a nearby market-rate building built by the same developer for $350,000 per unit, raising concerns about cost efficiency. ](https://x.com/maxdubler/status/1930996792541225275)
+	* [Bobby Fijan highlights the stark contrast in construction costs, noting that affordable housing units are being built for $1.2 million each, while market-rate units in the same development cost significantly less, raising questions about cost efficiency.](https://x.com/bobbyfijan/status/1930989149009404132)
+* [DC planners are intentionally planning for a housing shortage, openly admitting to this strategy in their draft Future Land Use Map for the 'DC 2050' Comprehensive Plan rewrite.](https://x.com/aarmlovi/status/2034386314024370502)
 
 
-## Rhode Island
+## Washington State
 
-- People in Rhode Island support homeless shelters [but not in their neighborhood](https://x.com/ArmandDoma/status/1967767827265491238) 
-
-## Indiana
-
-* [Indiana has banned light rail, potentially hindering billions in development, prompting calls for repeal.](https://x.com/TheGreeneBJ/status/2022313461498147304)
-
-## Maryland
-
-* [The Frederick County Council is holding a second vote on a proposed overlay zoning district to limit major development around Sugarloaf Mountain, building upon the existing Sugarloaf Treasured Landscape Management Plan.](https://www.instapaper.com/read/2008863330)
-* [Frederick County residents expressed environmental and infrastructure concerns regarding the Eastalco development proposal within the Livable Frederick comprehensive plan.](https://www.instapaper.com/read/2008863120)
-
-## Missouri
-
-* [Hunter (@StatisticUrban) argues that permanently freezing property taxes distorts housing markets and guts local services, citing St. Charles County's rejection of Proposition RT.](https://x.com/StatisticUrban/status/2042408122468409496)
+### Seattle
+* [The article highlights a concerning trend where affluent NIMBYs oppose affordable housing projects in their neighborhoods while simultaneously opposing market-rate developments in others, suggesting a broader issue of exclusionary zoning and conflicting priorities. This is exemplified by the ongoing opposition to affordable housing in San Francisco's Mission District despite previous approvals for market-rate projects.](https://x.com/djw172/status/1931752189057507807)
+* Seattle [imposes high energy standards](https://x.com/buildhomez/status/1962218440103739829) without caring about the rise in costs
 
 
 ## Sunbelt States
 
 - Sunbelt cities used to [build more homes](https://x.com/EricLevitz/status/1932173197505650896) in response to higher prices, but not anymore
 	- This is also [shown in a study](https://x.com/TheStalwart/status/1932172966546100581)
+
+
+## Canada
+
+- Olympic Village residents in Canada [try to block a 4-story elementary school](https://x.com/StatisticUrban/status/1965975738366177323) 
+- British Columbia conservatives [want to preserve single-family housing](https://x.com/yhdistyminen/status/1837933008709374438)
+
+### Toronto
+
+* [@observinthecity criticizes NIMBYs who tried to block a newly approved 11-story Tibetan monastery and housing development in Parkdale to save a 150-year-old tree.](https://x.com/observinthecity/status/2084391304532824423)
+
+### Vancouver
+- About [80% of the city](https://x.com/HousingSpock/status/1802822110768951597) is zoned for SFH only
+- [White-splaining indigenous heritage](https://x.com/Khelsilem/status/1844438857787507016)
+- Vacancy rate [is about 0.5%](https://x.com/ArmandDoma/status/1855121662070476940)
+* [Dakotah Nielsen criticizes the cancellation of Vancouver's '15-minute city' Villages Plan, arguing that prioritizing suburban sprawl over walkable European-style urban design harms community and family life.](https://x.com/DakotahNielsen/status/2082507457612652737)
+
+
+## China
+
+- In China they [hold a public meeting](https://x.com/Colin_d_m/status/1997082856917541247) to hear complaints and then do the work anyway
+
+## France
+* [French President Macron has enacted strict housing policies, including making it illegal to build a second house unless existing structures are demolished, aiming for zero net land development by 2050.](https://x.com/ArmandDoma/status/1977779987190026453)
+
+
+## Germany
+
+* [Lux_Stella highlights a post by actsmaniac confirming that Berlin's anti-gentrification measures restrict luxury modernization, such as high-end fittings and second bathrooms, to prevent rent increases and resident displacement.](https://x.com/Lux_Stella_/status/2089293487162249499)
+
+* [A viral Financial Times comment shared by @actsmaniac illustrates how Berlin's rent control policies distort the housing market, forcing landlords like Ping Ping to make inefficient allocation choices to mitigate long-term tenant risks.](https://x.com/actsmaniac/status/2082505467046056388)
 
 
 ## Great Britain
@@ -515,28 +540,24 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 * [The High Court ordered the demolition of a six-flat building in Headington Quarry, Oxford, due to exceeding permitted height and conflicting with local development plans.](https://x.com/nikicaga/status/1952727706807803952)
 * Three UK residents complain about children playing in park [and it is bulldozed](https://x.com/SAshworthHayes/status/1997056460174290971)
 
+### London
+* [In response to @actsmaniac's critique that modern communists offer only resentment, @lyrasie defends her anger as a justified reaction to systemic financial exploitation in London.](https://x.com/actsmaniac/status/2033925627804266747)
+* [Hayden (@the_transit_guy) criticizes the decision to bury HS2 train tracks under a field to appease UK NIMBYs complaining about 'visual blight' as an absolute absurdity in modern rail history.](https://x.com/the_transit_guy/status/2074119169654542720)
+* [According to @bigseb31213 and @Ben_A_Hopkinson, London's annual housing starts have plummeted to just over 4,000 units, causing housing affordability to collapse as supply fails to meet demand.](https://x.com/bigseb31213/status/2073067727430803904)
+- A tunnel project between Kent and Essex led to a [360K page planning document](https://x.com/Ale_xRich/status/2124520032340214227), costing about $300M just to construct the document
+
+
+
 ## Ireland
 - Ireland's state-owned energy company [failed environmental assessment](https://x.com/AlecStapp/status/1951039748006453628) to build wind farms, but tearing down turbines also requires environmental review
 
-## France
-* [French President Macron has enacted strict housing policies, including making it illegal to build a second house unless existing structures are demolished, aiming for zero net land development by 2050.](https://x.com/ArmandDoma/status/1977779987190026453)
 
+## Netherlands
+The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDonovan/status/1787790509420970002) due to a lack of construction.
 
-## China
+## Spain
 
-- In China they [hold a public meeting](https://x.com/Colin_d_m/status/1997082856917541247) to hear complaints and then do the work anyway
-
-## Canada
-
-- Olympic Village residents in Canada [try to block a 4-story elementary school](https://x.com/StatisticUrban/status/1965975738366177323) 
-
-## Germany
-
-* [Lux_Stella highlights a post by actsmaniac confirming that Berlin's anti-gentrification measures restrict luxury modernization, such as high-end fittings and second bathrooms, to prevent rent increases and resident displacement.](https://x.com/Lux_Stella_/status/2089293487162249499)
-
-* [A viral Financial Times comment shared by @actsmaniac illustrates how Berlin's rent control policies distort the housing market, forcing landlords like Ping Ping to make inefficient allocation choices to mitigate long-term tenant risks.](https://x.com/actsmaniac/status/2082505467046056388)
-
-
+- Spain’s strong tenant rights system [has led to housing prices rising and the far-right taking power](https://x.com/KennyBurgosNY/status/2126326618407030953)
 
 
 
@@ -544,12 +565,6 @@ The Netherlands is [also facing a housing crisis](https://twitter.com/StuartBDon
 - Charlotte City council [pushes against tall structures](https://x.com/Tesho13/status/1792893944000340439?t=oKQOw5xZtYX8-jpcHOK-0A&s=19)
 - Paris residents at the time [opposed the Eiffel Tower](https://x.com/JohnArnoldFndtn/status/1820873197106991253)
 * [A survey reveals suburban residents' paranoia about increased crime and littering led to a rejection of sidewalk construction, illustrating a fear of neighbors and a belief they live in a sitcom.](https://x.com/JamesPhl96/status/2003449561004802336)
-
-### London
-* [In response to @actsmaniac's critique that modern communists offer only resentment, @lyrasie defends her anger as a justified reaction to systemic financial exploitation in London.](https://x.com/actsmaniac/status/2033925627804266747)
-* [Hayden (@the_transit_guy) criticizes the decision to bury HS2 train tracks under a field to appease UK NIMBYs complaining about 'visual blight' as an absolute absurdity in modern rail history.](https://x.com/the_transit_guy/status/2074119169654542720)
-* [According to @bigseb31213 and @Ben_A_Hopkinson, London's annual housing starts have plummeted to just over 4,000 units, causing housing affordability to collapse as supply fails to meet demand.](https://x.com/bigseb31213/status/2073067727430803904)
-
 
 
 

@@ -21,6 +21,7 @@ The System Sponsor: Citibank"
 * [New York members will benefit from lower Citi Bike e-bike fares, capped at $3.65 for 45-minute rides, thanks to a deal leveraging Lyft for sustainable charging.](https://x.com/ShabazzStuart/status/2124870617153556750)
 * [Daniel Trubman points out hypocrisy, suggesting that taxpayer-funded infrastructure beneficial to a corporation like Lyft wouldn't be labeled 'neoliberal' if another NYC mayor were to implement it.](https://x.com/dmtrubman/status/2124866682246074794)
 * [Lyft CEO says city is paying capital costs, increasing advertising at kiosks, and seeking to boost volume.](https://x.com/davidrisher/status/2125012286154891746)
+- "CitiBike is getting more usage every year, which is good. So it doesn't seem like cost is limiting use. I'd say a bigger focus should be expanding the program to more parts of the city. If the city uses public capital to build and leases to Lyft it would have a bigger impact." -[Me](https://x.com/HandNF/status/2105741924573630727)
 
 <!--stackedit_data:
 eyJoaXN0b3J5IjpbLTYzMjY2ODMyNywtMTM2OTMyNDQ5OF19

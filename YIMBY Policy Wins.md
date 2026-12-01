@@ -107,6 +107,7 @@ Emeryville is [one city that has managed to retain Black residents through devel
 * [Max Dubler highlights a NIMBY newsletter inadvertently praising California YIMBY's legislative strategy of using state housing laws like AB 2011 and SB 330 to bypass local review.](https://x.com/maxdubler/status/2085467189713522715)
 * [Senator Scott Wiener's bill SB 677 has received final Senate approval to close key loopholes, such as frivolous subdivision mapping appeals and abused bond hearings, that delay affordable housing development.](https://x.com/Scott_Wiener/status/2094239476390498694)
 * [Senator Scott Wiener announced that SB 908, a bill allowing homeowners to install energy-efficient windows without city or HOA micro-management, has passed the Senate and is headed to the Governor.](https://x.com/Scott_Wiener/status/2092803284591616328)
+- Scott Weiner and YIMBY groups partnered to push a [repeal of the state’s Faircloth amendment](https://x.com/HandNF/status/2119489560249860580)
 
 
 ### San Francisco
@@ -211,6 +212,7 @@ A development project in Fenway is seeking to [build 30 stories](https://www.uni
 * [Boston Globe editorial board argues that planning and zoning boards should justify rejections or reductions of apartment projects, as such actions undermine public good.](https://x.com/berkie1/status/2005293673987334533) 
 * * [Jonathan Berk argues that while science-based septic system regulations are crucial for environmental protection, they shouldn't be overly restrictive and used to impede housing development.](https://x.com/berkie1/status/1977346834499502304) in the Boston Globe
 * [ConnectedSF shared updates on a local protest opposing the proposed 25-story Marina Safeway Development, urging residents to sign a petition against the fast-tracked AB 2011 approval.](https://x.com/ConnectedSF/status/2039404758335939050)
+- The city passes [an elimination](https://x.com/_johnsonator/status/2123181616042574279) of parking minimums
 
 ## Michigan
 
@@ -409,6 +411,7 @@ The city passed [a number of housing reforms](https://x.com/aarmlovi/status/1818
 ## South Carolina
 
 - Charlotte has [transit-oriented development](https://x.com/YIMBYLAND/status/1961880422226280927) in the South End
+- Housing reforms in Raleigh starting [in 2022](https://x.com/DHPIV/status/2122665270015574024) led real rents to fall by 15%
 
 ## Tennessee
 
@@ -445,6 +448,7 @@ Rents [are now falling](https://x.com/ArmandDoma/status/1810161795480580249).
 
 ## Virginia
 - Charlottesville's new zoning code is repealed, [leaving no zoning code at all](https://x.com/christianbrits/status/1942630987550072846)
+- A 23-story tower in [Ballston](https://x.com/TODNewsHub/status/2122328851250651529) would provide hundreds of new homes
 
 ## Washington State
 - New governor, Bob Ferguson, aims to [streamline permitting and reduce housing regulations](https://x.com/SEANewLiberals/status/1879648206214373609) through executive orders
